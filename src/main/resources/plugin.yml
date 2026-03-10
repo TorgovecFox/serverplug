@@ -1,0 +1,12 @@
+name: ServerPlugRPG
+version: 1.0.0
+main: com.serverplug.rpg.ServerPlugRPGPlugin
+api-version: '1.21'
+authors: [Codex]
+commands:
+  rpg:
+    description: RPG class/progression command
+    usage: /rpg <class|spec|cast|info|xp>
+permissions:
+  serverplug.admin:
+    default: op
